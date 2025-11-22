@@ -1,0 +1,190 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* position: relative; */
+    background-color: black;
+
+}
+
+#navbar_ {
+    backdrop-filter: blur(6px);
+    width: 100vw;
+}
+
+
+a {
+    cursor: pointer;
+    transition: .14s;
+
+    &:hover {
+
+        scale: 1.03;
+        transition: .14s;
+        filter: drop-shadow(1px 1px);
+    }
+}
+
+.wrapper {
+    /* margin-top: 0px; */
+    position: sticky;
+    top: 0;
+    background: url("assets/bg-img2.jpg");
+    width: 100vw;
+    height: 100vh;
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+}
+
+.overlay {
+    background-color: #00000055;
+}
+
+#brand {
+    /* color: rgb(189, 2, 2); */
+    /* text-decoration: underline; */
+    /* font-family: "Pacifico", cursive; */
+    font-family: "Dancing Script", cursive;
+    filter: brightness(1);
+    /* color: rgba(240, 248, 255, 0.551); */
+}
+
+.capture {
+    color: rgba(240, 248, 255, 0.486);
+    /* font-family: "Libre Barcode 39", system-ui; */
+}
+
+
+.indro-section-wrapper {
+    /* margin-top: 50px; */
+    margin-top: 100px;
+    backdrop-filter: blur(6px);
+    color: whitesmoke;
+    box-shadow: 1px 1px 10px rgb(84, 84, 84);
+}
+
+.heading {
+    /* line-height: 69px; */
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 100px;
+}
+
+.description {
+    font-family: "Dancing Script", cursive;
+    /* line-height: 10px; */
+}
+
+.gallery {
+    /* background: url(assets/bg-img.jpg); */
+    /* background-color: rgb(57, 1, 1); */
+    backdrop-filter: blur(10px);
+    background: url("assets/gallerybg1.jpg");
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    padding-bottom: 50px;
+}
+
+.gallery img {
+    box-shadow: 10px 10px 10px rgb(0, 0, 0);
+    transition: .14s;
+    border-radius: 20px;
+    cursor: pointer;
+
+    &:hover {
+        transition: .14s;
+        scale: 1.03;
+    }
+}
+
+.gallery video {
+    box-shadow: 10px 10px 10px rgb(0, 0, 0);
+    border-radius: 20px;
+    cursor: pointer;
+    transition: .14s;
+
+    &:hover {
+        transition: .14s;
+        scale: 1.03;
+    }
+}
+
+.gallery-h1 {
+    font-family: "Dancing Script", cursive;
+    font-size: 80px;
+}
+
+.gallery button {
+    /* background-color: rgb(133, 81, 13); */
+    border: none;
+    transition: .14s;
+
+    &:hover {
+        transition: .14s;
+        color: white;
+        background-color: black;
+        border: none;
+    }
+}
+
+/* justify-content: center; */
+
+.col-img-1t-row {
+    height: 300px;
+    width: 300px;
+    background: url("assets/img1.jpg");
+}
+
+.backdrop-filter {
+    backdrop-filter: blur(6px);
+
+}
+
+#contact {
+    background: url("assets/footerbg.jpg");
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+}
+
+.backdrop-filter {
+    backdrop-filter: blur(6px);
+
+}
+
+.bookheading {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+@keyframes bounce2 {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-30px);
+    }
+
+    60% {
+        transform: translateY(-15px);
+    }
+}
+
+.social-hover:hover {
+    transition: .14s;
+    scale: 1.1;
+    cursor: pointer;
+    transform: translateY(-5px);
+    /* box-shadow: 10px 10px 10px black; */
+    filter: drop-shadow(1px 1px);
+}
